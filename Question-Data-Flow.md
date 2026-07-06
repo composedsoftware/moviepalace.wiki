@@ -1,11 +1,13 @@
 ```mermaid
-flowchart TD
+flowchart LR
     subgraph CLIENT
+        direction TB
         A[Client requests question]
         I[Client receives question]
     end
 
     subgraph SERVER
+        direction TB
         B[Server receives question]
         C[Process request]
         D[Retrieve data]
@@ -14,6 +16,7 @@ flowchart TD
     end
 
     subgraph DATA
+        direction TB
         E["Retrieve info (cache or TMDB)"]
         G[Cache data]
     end
