@@ -26,4 +26,4 @@ flowchart TD
     F -.-> G
     F --> H
     H --> I
-mermaid
+```
