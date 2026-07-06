@@ -18,6 +18,9 @@ flowchart TD
         G[Cache data]
     end
 
+    CLIENT --> SERVER
+    SERVER --> DATA
+
     A --> B
     B --> C
     C --> D
