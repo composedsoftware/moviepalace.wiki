@@ -1,8 +1,9 @@
 ```mermaid
 flowchart TD
-    subgraph CLIENT
-        A[Client requests question]
-        I[Client receives question]
+
+    subgraph DATA
+        E["Retrieve info (cache or TMDB)"]
+        G[Cache data]
     end
 
     subgraph SERVER
@@ -13,9 +14,9 @@ flowchart TD
         H[Package question for client]
     end
 
-    subgraph DATA
-        E["Retrieve info (cache or TMDB)"]
-        G[Cache data]
+    subgraph CLIENT
+        A[Client requests question]
+        I[Client receives question]
     end
 
     A --> B
@@ -26,9 +27,5 @@ flowchart TD
     F -.-> G
     F --> H
     H --> I
-
-
-    CLIENT --> SERVER
-    SERVER --> DATA
 
 ```
