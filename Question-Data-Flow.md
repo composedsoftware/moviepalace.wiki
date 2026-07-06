@@ -1,3 +1,4 @@
+```mermaid
 flowchart TD
     subgraph CLIENT
         A[Client requests question]
@@ -25,3 +26,4 @@ flowchart TD
     F -.-> G
     F --> H
     H --> I
+mermaid
